@@ -1,0 +1,33 @@
+create database loan;
+go
+use loan;
+go
+create table Customer(
+coustomer_number int primary key,
+customer_name nvarchar(20),
+adres nvarchar(30));
+create table Collector(
+collector_ıd int primary key,
+collector_name nvarchar(30));
+create table LoanContract(
+contract_ıd int primary key,
+Date_contract_starts datetime,
+Datecontract_ends datetime,
+ınterest_rate int,
+Loan_amount int,
+Loan_payment_amount_Due int,
+Loan_payment_frequency int,
+Loan_payment_due_date datetime);
+create table paymentType(
+payment_type_code int primary key,
+payment_type_description nvarchar(20));
+create table Payment(
+payment_id int primary key);
+
+alter table payment
+add remarks varchar(20)
+
+use loan;
+go
+alter table LoanContract
+add customer__number int ,collector_ıd int ;
